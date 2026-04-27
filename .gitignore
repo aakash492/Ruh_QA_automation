@@ -1,0 +1,68 @@
+# Secrets
+.env
+.env.local
+*.env
+
+# Generated data and media
+data/
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.mp4
+*.webm
+*.mov
+*.mp3
+*.wav
+*.zip
+*.tar.gz
+
+# Large generated reports
+ruh-qa-agent-eval-review.html
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+env/
+
+# Databases / logs
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Claude Code local-only settings
+.claude/settings.local.json
+
+# Playwright artifacts
+playwright-report/
+playwright-results.json
+test-results/
+tests/test-results/
+
+# Node
+node_modules/
+package-lock.json
+
+# Test auth state (contains real tokens)
+.auth/
+tests/.auth/

@@ -1,0 +1,29 @@
+# Autonomous QA Intelligence Agent — Python Dependencies
+
+# ── AI Providers (at least one required) ──────────────────────────────────────
+anthropic>=0.25.0          # Claude (recommended)
+# openai>=1.10.0           # Uncomment for OpenAI/GPT
+
+# ── Test Execution ────────────────────────────────────────────────────────────
+playwright>=1.43.0          # Cross-browser E2E testing
+
+# ── File Parsing ──────────────────────────────────────────────────────────────
+openpyxl>=3.1.2             # Excel (.xlsx) parsing
+pyyaml>=6.0.1               # YAML test case files
+
+# ── API & HTTP ────────────────────────────────────────────────────────────────
+requests>=2.31.0            # Jira, Linear, Slack HTTP calls
+
+# ── Data ──────────────────────────────────────────────────────────────────────
+# sqlite3 is built into Python — no install needed
+
+# ── Optional: Enhanced text similarity for dedup ─────────────────────────────
+# sentence-transformers>=2.6.0   # Enable semantic deduplication
+# numpy>=1.26.0
+
+# ── Optional: Performance testing ────────────────────────────────────────────
+# locust>=2.24.0             # Enable performance/load testing
+
+# ── Dev / testing ─────────────────────────────────────────────────────────────
+pytest>=8.0.0
+pytest-asyncio>=0.23.0

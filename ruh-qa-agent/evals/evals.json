@@ -1,0 +1,23 @@
+{
+  "skill_name": "ruh-qa-agent",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "I have a CSV file with test cases at tests/sample_tests.csv. Can you ingest those into the QA agent and run the full pipeline on them? I want to see what passes and what fails, and auto-generate bugs for any failures.",
+      "expected_output": "The agent ingests the CSV file, runs the full 10-step pipeline (ingest → execute → RCA → bug generation → approval), and presents a summary with pass/fail counts, generated bugs, and risk scores.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Generate test cases from this user story: 'As a user, I want to be able to search for employees by name so I can quickly find the AI agent I need to interact with.' Then show me what tests were generated without running them.",
+      "expected_output": "The agent uses the AI test generator to create 5-8 test cases covering happy path (valid search), edge cases (partial match, special characters), and negative scenarios (empty search, no results). Displays them clearly without executing.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "I want to check the health of our API endpoints on app-qa.ruh.ai. Can you validate the APIs and tell me which ones are healthy and which aren't?",
+      "expected_output": "The agent runs the APIValidator against the default endpoints (health, users, products, orders, auth, cart, search), reports status codes, response times, and any failures. Presents a clear summary table.",
+      "files": []
+    }
+  ]
+}
